@@ -21,8 +21,8 @@ function Header() {
           <div className="container header-container">
             <div className="header-left">
               <div className="logo-wrapper">
-                <img src={logoImg} alt="HealthCareTeam Studio" className="logo-img" />
-                <span className="studio-name">HealthCareTeam Studio</span>
+                <img src={logoImg} alt="Global Youth Interchange" className="logo-img" />
+                <span className="studio-name">Global Youth Interchange</span>
               </div>
             </div>
 
@@ -52,8 +52,8 @@ function HomePage() {
       <section id="about" className="section about">
         <div className="container about-row">
           <div className="about-text-container">
-            <h2 className="highlight-title">HealthCareTeam Studio – Welcome Aboard</h2>
-            <p className="about-text">HealthCareTeam Studio is a forward-thinking mobile app studio committed to crafting innovative, dependable, and easy-to-use applications. Our mission is to blend creativity with functionality, delivering solutions that span across casual gaming, productivity, lifestyle, and education. Each app we develop is carefully designed with user experience in mind — offering intuitive navigation, thoughtful details, and practical value — to make everyday life simpler, smarter, and more enjoyable for users around the globe.
+            <h2 className="highlight-title">Global Youth Interchange – Welcome Aboard</h2>
+            <p className="about-text">Global Youth Interchange is a forward-thinking mobile app studio committed to crafting innovative, dependable, and easy-to-use applications. Our mission is to blend creativity with functionality, delivering solutions that span across casual gaming, productivity, lifestyle, and education. Each app we develop is carefully designed with user experience in mind — offering intuitive navigation, thoughtful details, and practical value — to make everyday life simpler, smarter, and more enjoyable for users around the globe.
             </p>
           </div>
           <div className="about-img-container">
@@ -87,9 +87,9 @@ function HomePage() {
           <h2>Contact Us</h2>
           <p>
             If you have any questions about this Privacy Policy, request support, please contact us at:<br />
-            <a href="mailto:khanhlinh59037@gmail.com">khanhlinh59037@gmail.com</a><br />
+            <a href="mailto:hathilien049@gmail.com">hathilien049@gmail.com</a><br />
             <span style={{ display: 'inline-block', marginTop: '10px' }}>
-              🏠 Dan Hoa, Thanh Oai Ha Noi - 100000 Vietnam (VN)
+              🏠 Dynavax Technologies Corporation 2100 Powell St 7TH FL Emeryville - 94608-1873 United States (US)
             </span>
           </p>
         </div>
@@ -109,7 +109,7 @@ function App() {
         </Routes>
         <footer className="footer">
           <div className="container text-center">
-            <p>&copy; {new Date().getFullYear()} HealthCareTeam Studio. All rights reserved.</p>
+            <p>&copy; {new Date().getFullYear()} Global Youth Interchange. All rights reserved.</p>
           </div>
         </footer>
       </div>
